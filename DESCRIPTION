@@ -1,0 +1,21 @@
+Package: SMAlpha
+Type: Package
+Title: Spatial Median Tests for Alpha in High-Dimensional Factor Models
+Version: 1.0.0
+Authors@R: c(person("Ping", "Zhao", role = "aut"),
+    person("Long", "Feng", email = "flnankai@nankai.edu.cn", role = c("aut", "cre")))
+Description: Fit studentized spatial median regressions and test joint
+    pricing restrictions with even power sums, the supremum norm and
+    adaptive Cauchy combinations. Compare benchmark tests, simulate
+    elliptical factor panels and reconstruct the numerical results of
+    Zhao and Feng from archived panel scores and bootstrap ranks.
+License: file LICENSE
+URL: https://github.com/flnankai/SMAlpha
+BugReports: https://github.com/flnankai/SMAlpha/issues
+Depends: R (>= 4.1.0)
+Imports: grDevices, graphics, stats, utils
+Encoding: UTF-8
+NeedsCompilation: no
+Author: Ping Zhao [aut],
+  Long Feng [aut, cre]
+Maintainer: Long Feng <flnankai@nankai.edu.cn>
